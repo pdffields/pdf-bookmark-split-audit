@@ -1,0 +1,26 @@
+{
+  "name": "pdf-bookmark-split-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF outlines/bookmarks, page counts, blank-page candidates, and suggested split ranges locally before splitting a PDF.",
+  "main": "index.js",
+  "bin": {
+    "pdf-bookmark-split-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "pdf",
+    "split-pdf",
+    "bookmarks",
+    "outlines",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/split-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
