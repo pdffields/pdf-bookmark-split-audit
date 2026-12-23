@@ -19,7 +19,7 @@
   ],
   "author": "PDFFields",
   "license": "MIT",
-  "homepage": "https://www.pdffields.com/split-pdf",
+  "homepage": "https://www.pdffields.com/split-pdf-by-bookmarks",
   "engines": {
     "node": ">=18.0.0"
   }

@@ -11,7 +11,7 @@ node index.js document.pdf [--chunk-size 10] [--json]
 ## Browser-Local PDF Splitter
 
 Split PDFs by page ranges, fixed intervals, or extracted sections in your browser with zero file uploads:
-https://www.pdffields.com/split-pdf
+https://www.pdffields.com/split-pdf-by-bookmarks
 
 ## License
 
